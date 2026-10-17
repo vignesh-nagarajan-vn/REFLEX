@@ -191,7 +191,6 @@
 %% Suppress the ACM reference-format block and copyright box for the
 %% pre-acceptance draft. TODO(camera-ready): remove these two lines and
 %% insert the rights block ACM supplies on acceptance.
-\settopmatter{printacmref=false}
 \setcopyright{none}
 
 \acmConference[ICAIF '26]{7th ACM International Conference on AI in
@@ -1025,26 +1024,16 @@ orders of magnitude of slack at every retained-factor count $k$.}
 \label{fig:universe}
 \end{figure*}
 
-\emph{Factor scaling (R5).} With per-bond volatilities dispersed at the
-data-calibrated cross-sectional coefficient of variation, $\rho(M)$ is flat
-at ${\approx}0.50$ from $d=8$ to $128$ bonds (Figure~\ref{fig:universe}) and
-pinned to the worst scalar modulus. On this calibration correlation does not
-manufacture cross-sectional instability, and the fragile mode is
-idiosyncratic. The Woodbury path computes $d=128$ in $0.12$\,s and matches
-the dense eigensolve to machine precision; the truncation bound holds with
-3--4 orders of magnitude of slack.
-
-\emph{Sinkhorn blur (R1 instrument).} Against the exact 1-D quantile $\Wone$,
-the debiased-divergence bias is U-shaped in the scale-relative blur at a
-fixed iteration budget. The minimum sits at $0.02\times$ std, giving
-$6.1\%$ ground-truth bias and $1.2\%$ on the config's CRN samples, and being
-scale-relative it transfers to real-unit configurations unchanged.
-
-\emph{Robust radius (R4).} Across normal, heavy-tailed, and skewed estimate
-distributions the $z\,s$ radius over-covers ($0.99$--$1.00$ at $95\%$
-nominal), and only railed-probe contamination degrades it ($0.938$). On the
-actual CRN probe estimates the quantile/$z\,s$ multiplier is $0.50$, so
-$z\,s$ is binding.
+With per-bond volatilities dispersed at the data-calibrated
+cross-sectional coefficient of variation, $\rho(M)$ stays at
+${\approx}0.50$ from $d=8$ to $128$ bonds (Figure~\ref{fig:universe}),
+pinned to the worst scalar modulus, so on this calibration the fragile mode
+is idiosyncratic (R5); the truncation bound holds with 3--4 orders of
+magnitude of slack. Against the exact 1-D quantile $\Wone$, the Sinkhorn
+bias is smallest at a scale-relative blur of $0.02\times$ std ($6.1\%$
+ground-truth bias, $1.2\%$ on the CRN samples). The $z\,s$ robust radius
+(R4) over-covers ($0.99$--$1.00$ at $95\%$ nominal) except under
+railed-probe contamination ($0.938$).
 
 %% ========================================================================
 \section{Conclusion}

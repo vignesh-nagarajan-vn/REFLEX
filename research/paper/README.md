@@ -107,6 +107,16 @@ unchanged, including the review-driven ones (the 4.70 against 3.17 threshold
 mismatch, and "against predicted 2x and 3x" in place of "as predicted").
 Still exactly 8 pages.
 
+**TAPS upload fixes (2026-10-17).** TAPS rejects
+`\settopmatter{printacmref=false}`, so it is removed and the ACM Reference
+Format block now prints on page 1. That pushed refs [21]-[24] onto a 9th
+page, so trim #2 was applied: Sec. 6.7 is one paragraph of headline numbers
+(dropped: the Woodbury timing and the quantile/z s multiplier). Back to
+exactly 8 pages, last page full. The upload zip `icaif26-177.zip` holds
+`source/` (comment-stripped, `\ANON`-resolved copy of `main.tex` as
+`icaif26-177.tex`, with the figures flat beside it, since TAPS does not find
+a `figures/` subfolder) and `pdf/`.
+
 **Not done, needs ACM:** the rights block (DOI, ISBN, licence), which ACM
 issues after the rights form is completed. It prints a copyright box and a
 reference-format block on page 1, which will cost space the paper does not
