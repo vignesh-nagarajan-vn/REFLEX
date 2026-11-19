@@ -6,8 +6,9 @@ A machine learning framework for markets where the data distribution is not fixe
 
 REFLEX reframes learning as solving for a self-consistent equilibrium: a fixed point where the market dynamics induced by a trading policy are stable under repeated interaction with that same policy.
 
-* **Preprint:** [arXiv:2608.16155](https://arxiv.org/abs/2608.16155) (cs.LG), 17 Aug 2026.
+* **Conference Proceedings:** [doi:10.1145/3858063.3858863](https://doi.org/10.1145/3858063.3858863) (official DOI).
 * **Conference:** accepted to [ACM ICAIF 2026](https://icaif2026.org/) on 2 Oct 2026, to be presented in Milan, Italy, 14-17 Nov 2026.
+* **Preprint:** [arXiv:2608.16155](https://arxiv.org/abs/2608.16155) (cs.LG), 17 Aug 2026.
 
 **What this folder is.** The research program built *around* the
 [`endo_market_v4`](../endo_market_v4/) `reflex` package - the extension and
